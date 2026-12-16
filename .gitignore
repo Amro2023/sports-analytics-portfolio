@@ -1,0 +1,13 @@
+data/
+Data/
+outputs/
+output/
+Outputs/
+*.csv
+*.zip
+*.xlsx
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+*.log
